@@ -391,3 +391,12 @@ Strix builds on the incredible work of open-source projects like [LiteLLM](https
 > You alone are responsible for obtaining authorization and complying with the law. Strix is provided "as is" with no warranty or liability for misuse.
 
 </div>
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [usestrix/strix](https://github.com/usestrix/strix), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/usestrix/strix
